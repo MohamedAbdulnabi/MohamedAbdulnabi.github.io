@@ -1,0 +1,19 @@
+# Angular
+web/node_modules/
+web/dist/
+web/.angular/
+
+# .NET
+api/**/bin/
+api/**/obj/
+*.user
+.vs/
+
+# Messages saved by the contact API
+api/**/data/
+*.jsonl
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/

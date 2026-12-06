@@ -1,0 +1,46 @@
+<a class="skip" href="#main">{{ lang.t(ui.skip) }}</a>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" routerLink="/" fragment="home">{{ lang.t(profile.name) }}<span class="dot" aria-hidden="true"></span></a>
+
+    <nav [attr.aria-label]="lang.t(ui.nav.main)">
+      @for (item of links; track item.id) {
+        <a routerLink="/" [fragment]="item.id" [class.active]="spy.active() === item.id">{{ lang.t(item.label) }}</a>
+      }
+    </nav>
+
+    <div class="tools">
+      <app-theme-toggle />
+      <app-language-menu />
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <router-outlet />
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="legal">
+      <a routerLink="/privacy">{{ lang.t(ui.footer.privacy) }}</a>
+      <span class="sep" aria-hidden="true"></span>
+      <span>
+        © {{ year }}
+        <a
+          class="owner"
+          [href]="profile.facebook"
+          target="_blank"
+          rel="noopener noreferrer"
+          [attr.aria-label]="lang.t(profile.name) + ' ' + lang.t(ui.footer.onFacebook)"
+          >{{ lang.t(profile.name) }}</a
+        >
+      </span>
+    </p>
+    <app-social-links [tipsUp]="true" />
+  </div>
+</footer>
+
+<app-back-to-top />

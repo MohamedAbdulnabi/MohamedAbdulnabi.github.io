@@ -1,0 +1,43 @@
+@if (status() === 'sent') {
+  <p class="notice ok" role="status">{{ lang.t(ui.sent) }}</p>
+}
+@if (failure(); as problem) {
+  <p class="notice bad" role="alert">{{ lang.t(problem) }}</p>
+}
+
+<form class="form" novalidate (submit)="submit($event)">
+  <label class="field">
+    <span>{{ lang.t(ui.name) }}</span>
+    <input type="text" name="name" autocomplete="name" [value]="name()" (input)="name.set(valueOf($event))"
+      [attr.aria-invalid]="errors().name ? 'true' : null" />
+    @if (errors().name; as e) {
+      <small class="error">{{ lang.t(e) }}</small>
+    }
+  </label>
+
+  <label class="field">
+    <span>{{ lang.t(ui.email) }}</span>
+    <input type="email" name="email" autocomplete="email" [value]="email()" (input)="email.set(valueOf($event))"
+      [attr.aria-invalid]="errors().email ? 'true' : null" />
+    @if (errors().email; as e) {
+      <small class="error">{{ lang.t(e) }}</small>
+    }
+  </label>
+
+  <label class="field">
+    <span>{{ lang.t(ui.message) }}</span>
+    <textarea name="message" rows="6" [value]="message()" (input)="message.set(valueOf($event))"
+      [attr.aria-invalid]="errors().message ? 'true' : null"></textarea>
+    @if (errors().message; as e) {
+      <small class="error">{{ lang.t(e) }}</small>
+    }
+  </label>
+
+  <div class="hp" aria-hidden="true">
+    <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" [value]="website()" (input)="website.set(valueOf($event))" /></label>
+  </div>
+
+  <button class="btn primary" type="submit" [disabled]="status() === 'sending'">
+    {{ status() === 'sending' ? lang.t(ui.sending) : lang.t(ui.send) }}
+  </button>
+</form>
