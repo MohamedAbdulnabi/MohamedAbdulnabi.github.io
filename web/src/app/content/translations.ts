@@ -294,9 +294,9 @@ const T: Readonly<Record<string, readonly [fr: string, de: string]>> = {
     'Diese Website ist mein persönliches Portfolio. Diese Seite erklärt, welche Daten sie erhebt und was ich damit mache. Kurz gesagt: nur das, was Sie mir über das Kontaktformular senden.',
   ],
   'What the contact form collects': ['Ce que recueille le formulaire de contact', 'Was das Kontaktformular erhebt'],
-  'When you send a message, the form sends your name, your email address and your message to FormSubmit (formsubmit.co), a form service that forwards them to my email inbox. I use them only to read your message and to reply to you.': [
-    "Quand vous envoyez un message, le formulaire transmet votre nom, votre adresse e-mail et votre message à FormSubmit (formsubmit.co), un service de formulaires qui les fait suivre vers ma boîte e-mail. Je les utilise uniquement pour lire votre message et vous répondre.",
-    'Wenn Sie eine Nachricht senden, schickt das Formular Ihren Namen, Ihre E-Mail-Adresse und Ihre Nachricht an FormSubmit (formsubmit.co), einen Formulardienst, der sie an mein E-Mail-Postfach weiterleitet. Ich nutze diese Angaben nur, um Ihre Nachricht zu lesen und Ihnen zu antworten.',
+  'When you send a message, the form sends your name, your email address and your message to Web3Forms (web3forms.com), a form service that forwards them to my email inbox. I use them only to read your message and to reply to you.': [
+    "Quand vous envoyez un message, le formulaire transmet votre nom, votre adresse e-mail et votre message à Web3Forms (web3forms.com), un service de formulaires qui les fait suivre vers ma boîte e-mail. Je les utilise uniquement pour lire votre message et vous répondre.",
+    'Wenn Sie eine Nachricht senden, schickt das Formular Ihren Namen, Ihre E-Mail-Adresse und Ihre Nachricht an Web3Forms (web3forms.com), einen Formulardienst, der sie an mein E-Mail-Postfach weiterleitet. Ich nutze diese Angaben nur, um Ihre Nachricht zu lesen und Ihnen zu antworten.',
   ],
   'What I do not collect': ['Ce que je ne recueille pas', 'Was ich nicht erhebe'],
   'The site sets no cookies and uses no analytics, advertising or tracking scripts. It does not load fonts or scripts from other services.': [
@@ -314,9 +314,9 @@ const T: Readonly<Record<string, readonly [fr: string, de: string]>> = {
     'Das Formular enthält ein verstecktes Feld, das Menschen nie sehen. Füllt ein automatisches Programm es aus, wird die Nachricht verworfen und nie gesendet.',
   ],
   'Sharing and storage': ['Partage et conservation', 'Weitergabe und Speicherung'],
-  'I do not sell, rent or share your information with anyone. Messages reach me by email through FormSubmit, whose own privacy policy covers that delivery, and I keep them only as long as I need to reply and follow up. The site is hosted on GitHub Pages, which may keep standard technical logs, such as IP addresses and request times.': [
-    "Je ne vends, ne loue ni ne partage vos informations avec qui que ce soit. Les messages me parviennent par e-mail via FormSubmit, dont la propre politique de confidentialité couvre cet acheminement, et je ne les garde que le temps nécessaire pour répondre et assurer le suivi. Le site est hébergé sur GitHub Pages, qui peut conserver des journaux techniques habituels, comme les adresses IP et l'heure des requêtes.",
-    'Ich verkaufe, vermiete oder teile Ihre Daten mit niemandem. Nachrichten erreichen mich per E-Mail über FormSubmit, dessen eigene Datenschutzerklärung diese Zustellung abdeckt, und ich bewahre sie nur so lange auf, wie ich sie für Antwort und Nachverfolgung brauche. Die Website wird auf GitHub Pages gehostet, das übliche technische Protokolle führen kann, etwa IP-Adressen und Zeitpunkte von Anfragen.',
+  'I do not sell, rent or share your information with anyone. Messages reach me by email through Web3Forms, whose own privacy policy covers that delivery, and I keep them only as long as I need to reply and follow up. The site is hosted on GitHub Pages, which may keep standard technical logs, such as IP addresses and request times.': [
+    "Je ne vends, ne loue ni ne partage vos informations avec qui que ce soit. Les messages me parviennent par e-mail via Web3Forms, dont la propre politique de confidentialité couvre cet acheminement, et je ne les garde que le temps nécessaire pour répondre et assurer le suivi. Le site est hébergé sur GitHub Pages, qui peut conserver des journaux techniques habituels, comme les adresses IP et l'heure des requêtes.",
+    'Ich verkaufe, vermiete oder teile Ihre Daten mit niemandem. Nachrichten erreichen mich per E-Mail über Web3Forms, dessen eigene Datenschutzerklärung diese Zustellung abdeckt, und ich bewahre sie nur so lange auf, wie ich sie für Antwort und Nachverfolgung brauche. Die Website wird auf GitHub Pages gehostet, das übliche technische Protokolle führen kann, etwa IP-Adressen und Zeitpunkte von Anfragen.',
   ],
   'Links to other sites': ["Liens vers d'autres sites", 'Links zu anderen Websites'],
   'The links to GitHub, LinkedIn, Facebook, WhatsApp, LeetCode and Codeforces take you to those services, and their own privacy policies apply there.': [

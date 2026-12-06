@@ -20,8 +20,8 @@ export const PRIVACY_POLICY = {
     {
       title: L('What the contact form collects', 'ما يجمعه نموذج التواصل'),
       text: L(
-        'When you send a message, the form sends your name, your email address and your message to FormSubmit (formsubmit.co), a form service that forwards them to my email inbox. I use them only to read your message and to reply to you.',
-        'عندما ترسل رسالة، يرسل النموذج اسمك وإيميلك ورسالتك إلى FormSubmit (formsubmit.co)، وهي خدمة نماذج تحوّلها إلى بريدي الإلكتروني. أستخدمها فقط لقراءة رسالتك والرد عليك.',
+        'When you send a message, the form sends your name, your email address and your message to Web3Forms (web3forms.com), a form service that forwards them to my email inbox. I use them only to read your message and to reply to you.',
+        'عندما ترسل رسالة، يرسل النموذج اسمك وإيميلك ورسالتك إلى Web3Forms (web3forms.com)، وهي خدمة نماذج تحوّلها إلى بريدي الإلكتروني. أستخدمها فقط لقراءة رسالتك والرد عليك.',
       ),
     },
     {
@@ -48,8 +48,8 @@ export const PRIVACY_POLICY = {
     {
       title: L('Sharing and storage', 'المشاركة والتخزين'),
       text: L(
-        'I do not sell, rent or share your information with anyone. Messages reach me by email through FormSubmit, whose own privacy policy covers that delivery, and I keep them only as long as I need to reply and follow up. The site is hosted on GitHub Pages, which may keep standard technical logs, such as IP addresses and request times.',
-        'لا أبيع معلوماتك ولا أؤجّرها ولا أشاركها مع أي أحد. تصلني الرسائل بالبريد الإلكتروني عبر FormSubmit، وتنطبق سياسة الخصوصية الخاصة بها على هذا التوصيل، وأحتفظ بها فقط للمدة التي أحتاجها للرد والمتابعة. الموقع مستضاف على GitHub Pages، التي قد تحتفظ بسجلات تقنية معتادة، مثل عناوين IP وأوقات الطلبات.',
+        'I do not sell, rent or share your information with anyone. Messages reach me by email through Web3Forms, whose own privacy policy covers that delivery, and I keep them only as long as I need to reply and follow up. The site is hosted on GitHub Pages, which may keep standard technical logs, such as IP addresses and request times.',
+        'لا أبيع معلوماتك ولا أؤجّرها ولا أشاركها مع أي أحد. تصلني الرسائل بالبريد الإلكتروني عبر Web3Forms، وتنطبق سياسة الخصوصية الخاصة بها على هذا التوصيل، وأحتفظ بها فقط للمدة التي أحتاجها للرد والمتابعة. الموقع مستضاف على GitHub Pages، التي قد تحتفظ بسجلات تقنية معتادة، مثل عناوين IP وأوقات الطلبات.',
       ),
     },
     {

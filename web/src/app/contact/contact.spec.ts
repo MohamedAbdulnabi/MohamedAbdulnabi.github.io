@@ -2,7 +2,7 @@ import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
 import { ContactComponent } from './contact';
-import { CONTACT_ENDPOINT } from './contact.api';
+import { CONTACT_ACCESS_KEY, CONTACT_ENDPOINT } from './contact.api';
 import { validateContact } from './validation';
 
 describe('validateContact', () => {
@@ -18,11 +18,11 @@ describe('validateContact', () => {
 });
 
 describe('ContactComponent', () => {
-  const ENDPOINT = 'https://forms.example/ajax/me@example.com';
+  const ENDPOINT = 'https://forms.example/submit';
   let http: HttpTestingController;
 
   function setup() {
-    TestBed.configureTestingModule({ providers: [provideHttpClient(), provideHttpClientTesting(), { provide: CONTACT_ENDPOINT, useValue: ENDPOINT }] });
+    TestBed.configureTestingModule({ providers: [provideHttpClient(), provideHttpClientTesting(), { provide: CONTACT_ENDPOINT, useValue: ENDPOINT }, { provide: CONTACT_ACCESS_KEY, useValue: 'test-key' }] });
     http = TestBed.inject(HttpTestingController);
     const fixture = TestBed.createComponent(ContactComponent);
     fixture.detectChanges();
@@ -64,15 +64,15 @@ describe('ContactComponent', () => {
     expect(request.request.method).toBe('POST');
     expect(request.request.headers.get('Accept')).toBe('application/json');
     expect(request.request.body).toEqual({
+      access_key: 'test-key',
       name: 'Sara',
       email: 'sara@example.com',
       message: 'Hello, I would like to talk about a project.',
-      _subject: 'Portfolio message from Sara',
-      _template: 'table',
-      _captcha: 'false',
+      subject: 'Portfolio message from Sara',
+      from_name: 'Portfolio',
     });
 
-    request.flush({ success: 'true' });
+    request.flush({ success: true });
     fixture.detectChanges();
 
     expect(root.querySelector('.notice.ok')).not.toBeNull();
@@ -95,7 +95,7 @@ describe('ContactComponent', () => {
     fill(root);
 
     root.querySelector('form')!.dispatchEvent(new Event('submit'));
-    http.expectOne(ENDPOINT).flush({ success: 'false', message: 'This form needs Activation.' });
+    http.expectOne(ENDPOINT).flush({ success: false, message: 'Invalid access key.' });
     fixture.detectChanges();
 
     expect(root.querySelector('.notice.bad')?.textContent).toContain('could not be sent');

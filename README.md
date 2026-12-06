@@ -1,6 +1,6 @@
 # Portfolio
 
-A personal portfolio built with **Angular 21**: a static, prerendered site in English, Arabic, French and German, hosted on GitHub Pages. The contact form sends messages by email through [FormSubmit](https://formsubmit.co). The `api` folder holds an optional .NET 10 contact API for hosts that can run one.
+A personal portfolio built with **Angular 21**: a static, prerendered site in English, Arabic, French and German, hosted on GitHub Pages. The contact form sends messages by email through [Web3Forms](https://web3forms.com). The `api` folder holds an optional .NET 10 contact API for hosts that can run one.
 
 ## Design decisions
 
@@ -65,7 +65,7 @@ npm run build               # prerenders the home page, the privacy policy and e
 ## Deploying
 
 - **Site:** every push to `main` runs `.github/workflows/deploy.yml`, which tests, builds and publishes `web/dist/web/browser` to GitHub Pages (Settings → Pages → Source: GitHub Actions). For a project site instead of `<user>.github.io`, build with `ng build --base-href /<repo>/`.
-- **Contact form:** messages go to `https://formsubmit.co/ajax/<CONTACT.email>`. The first message sends an activation link to that address; click it once and later messages arrive normally.
+- **Contact form:** messages go to `https://api.web3forms.com/submit` with the public access key in `WEB3FORMS_ACCESS_KEY` (`web/src/app/contact/contact.api.ts`). Web3Forms emails each message to the address the key was created for.
 
 ## Known limits
 
